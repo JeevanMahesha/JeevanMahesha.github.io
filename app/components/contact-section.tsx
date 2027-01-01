@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Mail, ArrowUpRight, Globe } from "lucide-react";
+import { ArrowUpRight, Globe } from "lucide-react";
 import { SiGithub, SiX } from "@icons-pack/react-simple-icons";
 
 function LinkedinIcon({ className }: { className?: string }) {
@@ -43,14 +43,6 @@ const socials = [
     color:
       "hover:border-zinc-500/40 hover:bg-zinc-500/5 dark:hover:bg-zinc-500/10",
     iconColor: "text-muted-foreground group-hover:text-foreground",
-  },
-  {
-    name: "Email",
-    icon: Mail,
-    link: "mailto:csejeevanmahesha@gmail.com",
-    color:
-      "hover:border-primary/40 hover:bg-primary/5 dark:hover:bg-primary/10",
-    iconColor: "text-primary/70 group-hover:text-primary",
   },
 ];
 
