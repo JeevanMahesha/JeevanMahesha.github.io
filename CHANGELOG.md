@@ -1,3 +1,5 @@
+## [5.3.0](https://github.com/JeevanMahesha/JeevanMahesha.github.io/compare/v5.2.1...v5.3.0) (2027-01-01)
+
 ## [5.2.1](https://github.com/JeevanMahesha/JeevanMahesha.github.io/compare/v5.2.0...v5.2.1) (2027-01-01)
 
 ## [5.2.0](https://github.com/JeevanMahesha/JeevanMahesha.github.io/compare/v5.1.0...v5.2.0) (2026-07-23)
